@@ -21,8 +21,8 @@ class PreventSpecialPhysicsBreakageListener : Listener {
         ) return cancel()
 
         if (
-            event.block.type in BlockGroup.requireBottomSupport
-            && below.type in BlockGroup.solid
+            event.block.type in BlockGroup.mayRequireBottomSupport
+            && below.type in BlockGroup.pseudoInteractable
         ) return cancel()
 
         if (event.block.state.data is Attachable) {
@@ -38,13 +38,8 @@ class PreventSpecialPhysicsBreakageListener : Listener {
 
             if (
                 event.block.type in BlockGroup.requireSolidToAttachTo
-                && attachedTo.type in BlockGroup.solid
+                && attachedTo.type in BlockGroup.pseudoInteractable
             ) return cancel()
         }
-    }
-
-    @EventHandler(priority = Event.Priority.High, ignoreCancelled = true)
-    fun test(event: BlockBreakEvent) {
-        System.out.println(event.toString())
     }
 }

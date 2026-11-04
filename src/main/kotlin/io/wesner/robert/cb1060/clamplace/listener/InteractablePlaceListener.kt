@@ -385,6 +385,7 @@ class InteractablePlaceListener : Listener {
         place()
 
         // flip and twist
+        // fyi: does not need any cloning because getState() is a factory
         val state = target.state
         val updateState = { stateData: MaterialData ->
             state.data = stateData
