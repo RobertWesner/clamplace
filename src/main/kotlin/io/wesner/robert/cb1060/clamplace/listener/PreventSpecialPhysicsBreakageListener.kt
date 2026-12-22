@@ -21,7 +21,7 @@ class PreventSpecialPhysicsBreakageListener : Listener {
         ) return cancel()
 
         if (
-            event.block.type in BlockGroup.mayRequireBottomSupport
+            event.block.type in BlockGroup.requireBottomSupport
             && below.type in BlockGroup.pseudoInteractable
         ) return cancel()
 

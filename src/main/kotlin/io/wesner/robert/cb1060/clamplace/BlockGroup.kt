@@ -176,9 +176,6 @@ object BlockGroup {
         Material.DIODE,
     )
 
-    // impeccable naming once again
-    val mayRequireBottomSupport = requireBottomSupportOrAttachTo + requireBottomSupport
-
     val requireBottomDirt = setOf(
         Material.SAPLING,
         Material.LONG_GRASS,

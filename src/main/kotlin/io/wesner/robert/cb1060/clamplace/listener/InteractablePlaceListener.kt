@@ -75,6 +75,9 @@ class InteractablePlaceListener : Listener {
         } else if (direction == BlockFace.DOWN) {
             // placing things below should always be handled by clamplace, now matter if interactable, to stay modern
             // this allows levers and similar
+
+            // wowzers! this took a while to notice, and I was the one to notice... you should still need to sneak on interactables
+            if (!player.isSneaking && clicked.type in BlockGroup.interactable && clicked.type !in BlockGroup.pseudoInteractable) return
         } else {
             // only require sneak and stuff on those that are not always allowed or pseudo-interactables
             if (!player.isSneaking && clicked.type !in BlockGroup.pseudoInteractable) return

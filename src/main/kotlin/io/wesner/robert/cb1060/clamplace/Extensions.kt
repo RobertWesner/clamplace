@@ -7,6 +7,7 @@ import org.bukkit.block.Block
 import org.bukkit.block.BlockFace
 import org.bukkit.block.BlockState
 import org.bukkit.craftbukkit.entity.CraftEntity
+import org.bukkit.entity.Arrow
 import org.bukkit.entity.Item
 import org.bukkit.entity.Painting
 import org.bukkit.entity.Player
@@ -33,7 +34,7 @@ val Block.isOccupied: Boolean
         for (dx in -1..1) for (dz in -1..1) {
             val chunk = world.getChunkAt(cx + dx, cz + dz)
             for (entity in chunk.entities) {
-                if (entity is Item) continue
+                if (entity is Item || entity is Arrow || entity is Painting) continue
 
                 val nms = (entity as CraftEntity).handle
                 val bb = nms.boundingBox ?: continue
