@@ -2,10 +2,12 @@
 
 Close-to-modern block placement in BETA 1.7.3!
 
-Made for [betamc.org](https://betamc.org), sponsored by [The Clammers Network](https://clammers.net).
+- Sneak placement
+- Slab fixes
+- Glass and more...
+
+Made for [BetaMC.org](https://betamc.org) and [Clammers](https://clammers.net).
 
 Requires [Kotlin plugin](https://github.com/BetaMC-Developers/kotlin-libs)!
 
-> Idea partially inspired by [SnapPlace](https://github.com/Antigeddon/SnapPlace) (by @Antigeddon).
->
-> Code clam-made from scratch in Kotlin.
+![](https://private-user-images.githubusercontent.com/155840994/672842672-d5d64845-7408-4936-bffb-2464bc6842a3.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTgzODQxMjUsIm5iZiI6MTc5ODM4MzgyNSwicGF0aCI6Ii8xNTU4NDA5OTQvNjcyODQyNjcyLWQ1ZDY0ODQ1LTc0MDgtNDkzNi1iZmZiLTI0NjRiYzY4NDJhMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyN1QxNTAzNDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02YTQxZWE0MWUwNWM2MjhjMmM4YmM0ODQ2NDY0NTc3OTIyNWUzNDE4NTU4MDU4ZmMwYTQwNDNlMTE4OWFkOTY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.GQIZOAWbNjFvp86jGDu0ghtgKMotMBX1PJpQWX9hIo0)

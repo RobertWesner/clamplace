@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "io.wesner.robert.cb1060.clamplace"
-version = "1.3.3"
+version = "1.3.4"
 
 repositories {
     mavenCentral()

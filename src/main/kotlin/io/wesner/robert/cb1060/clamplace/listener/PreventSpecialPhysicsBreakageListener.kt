@@ -30,6 +30,10 @@ class PreventSpecialPhysicsBreakageListener : Listener {
 
             if (
                 event.block.type == Material.TRAP_DOOR
+                // guard to only consider cancelling if it is not validly attached
+                // otherwise valid placements will be redstone canceled
+                // and no, the `- BlockGroup.trapdoorAllowAttachTo` is NOT redundant
+                && attachedTo.type !in BlockGroup.solid - BlockGroup.trapdoorAllowAttachTo
                 && (
                     attachedTo.type in BlockGroup.trapdoorAllowAttachTo
                     || below.type in BlockGroup.solid + BlockGroup.trapdoorAllowAttachTo
